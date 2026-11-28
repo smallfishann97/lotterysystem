@@ -1,0 +1,19 @@
+{
+  "name": "抽籤管理系統 V2.1",
+  "short_name": "抽籤系統",
+  "description": "森系質感 3D/2D 互動抽籤管理系統（支援 Excel 與 Google 表單同步）",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#eaf7e4",
+  "theme_color": "#5ec269",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
