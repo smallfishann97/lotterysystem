@@ -4,21 +4,23 @@
       <stop offset="0%" stop-color="#69ce74"/>
       <stop offset="100%" stop-color="#3da55b"/>
     </linearGradient>
-    <radialGradient id="glow" cx="50%" cy="46%" r="48%">
-      <stop offset="0%" stop-color="#fff9db" stop-opacity="0.34"/>
+    <radialGradient id="glow" cx="50%" cy="46%" r="46%">
+      <stop offset="0%" stop-color="#fff9db" stop-opacity="0.4"/>
       <stop offset="100%" stop-color="#fff9db" stop-opacity="0"/>
     </radialGradient>
   </defs>
-  <!-- 100% full-bleed square background: NO rx, NO transparent corners -->
+  <!-- 100% full-bleed square background: NO transparent corners -->
   <rect x="0" y="0" width="512" height="512" fill="url(#bg)"/>
-  <circle cx="256" cy="240" r="220" fill="url(#glow)"/>
-  <!-- Centered lottery box inside safe zone for circle/squircle masks -->
-  <g transform="translate(86, 86) scale(9.45)">
+  <!-- Cozy rounded square badge with thick dark-brown border inside safe zone -->
+  <rect x="52" y="52" width="408" height="408" rx="88" fill="url(#bg)" stroke="#6B421D" stroke-width="24"/>
+  <rect x="64" y="64" width="384" height="384" rx="76" fill="url(#glow)"/>
+  <!-- Centered lottery box -->
+  <g transform="translate(104, 102) scale(8.45)">
     <rect x="9" y="5" width="7" height="14" rx="2.5" transform="rotate(-14 9 5)" fill="#FF9EB5" stroke="#7A3C4F" stroke-width="1.8"/>
     <rect x="20" y="4" width="7" height="14" rx="2.5" transform="rotate(14 20 4)" fill="#4ECDC4" stroke="#226B65" stroke-width="1.8"/>
     <rect x="14.5" y="3" width="7" height="15" rx="2.5" fill="#FFD447" stroke="#9B6210" stroke-width="1.8"/>
-    <rect x="6" y="15" width="24" height="16" rx="5" fill="#E9BC7E" stroke="#754D22" stroke-width="2.2"/>
-    <path d="M6 19.5H30" stroke="#754D22" stroke-width="2"/>
+    <rect x="6" y="15" width="24" height="16" rx="5" fill="#E9BC7E" stroke="#6B421D" stroke-width="2.2"/>
+    <path d="M6 19.5H30" stroke="#6B421D" stroke-width="2"/>
     <path d="M18 21.2L19.4 24.1L22.6 24.5L20.3 26.7L20.9 29.8L18 28.3L15.1 29.8L15.7 26.7L13.4 24.5L16.6 24.1L18 21.2Z" fill="#FFFDF4" stroke="#9B6210" stroke-width="1.2" stroke-linejoin="round"/>
   </g>
 </svg>
