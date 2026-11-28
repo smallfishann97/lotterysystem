@@ -2679,6 +2679,162 @@ body.draw-suspense-active .stage-arena {
   border: 2px solid var(--border-subtle);
   border-radius: 14px;
   font-size: 13px;
+}
+@media (max-width: 640px) {
+  .topbar {
+    padding: 10px 14px;
+    gap: 10px;
+  }
+  .topbar-actions {
+    width: 100%;
+    justify-content: space-between;
+    gap: 6px;
+  }
+  .present-btn,
+  .record-btn {
+    padding: 6px 11px;
+    font-size: 12px;
+  }
+  .nav-tabs {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 6px;
+    padding: 6px;
+    border-radius: 20px;
+    overflow: visible;
+    width: 100%;
+  }
+  .nav-tab {
+    justify-content: center;
+    padding: 8px 10px;
+    font-size: 13px;
+    width: 100%;
+  }
+  .main-content {
+    padding: 14px 12px 28px;
+  }
+  .stage-header {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+  .event-heading {
+    width: 100%;
+    min-width: 0;
+  }
+  .event-title-input {
+    width: 100% !important;
+    max-width: 100% !important;
+    font-size: 18px !important;
+    padding: 6px 8px !important;
+    line-height: 1.35;
+  }
+  .stage-metrics {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    width: 100%;
+  }
+  .metric-chip {
+    padding: 10px 6px;
+    min-width: 0;
+  }
+  .metric-label {
+    font-size: 11px;
+    white-space: nowrap;
+  }
+  .metric-value {
+    font-size: 22px;
+  }
+  .stage-arena {
+    padding: 16px 14px;
+  }
+  .prize-bar {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+  .prize-selector-wrap {
+    width: 100%;
+    min-width: 0;
+  }
+  .prize-select-row {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .prize-select-row .select-custom {
+    flex: 1 0 100%;
+    width: 100%;
+    min-width: 0;
+  }
+  .prize-select-row .select-custom select {
+    width: 100%;
+    font-size: 14px;
+  }
+  .prize-select-row > button {
+    flex: 1 1 calc(50% - 4px);
+    justify-content: center;
+    padding: 8px 10px;
+  }
+  .prize-progress-wrap {
+    width: 100%;
+    min-width: 0;
+  }
+  .footer-disclaimer-wrap {
+    padding: 16px 14px;
+    border-radius: 20px;
+  }
+  .footer-disclaimer-text {
+    font-size: 12.5px;
+    text-align: left;
+    line-height: 1.75;
+    margin-bottom: 14px;
+  }
+  .footer-links-row {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+  }
+  .footer-links-row .footer-sep {
+    display: none;
+  }
+  .footer-link-btn {
+    width: 100%;
+    padding: 8px 6px;
+    font-size: 12.5px;
+    background: var(--bg-surface);
+    border: 1.5px solid var(--border-subtle);
+    border-radius: 12px;
+    text-align: center;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  #btn-install-app {
+    grid-column: 1 / -1;
+    width: 100%;
+    padding: 9px 12px;
+  }
+  .site-counter-bar {
+    gap: 8px;
+  }
+  .site-counter-pill {
+    padding: 6px 12px;
+    font-size: 12px;
+  }
+  .footer-row {
+    flex-direction: column;
+    gap: 4px;
+    text-align: center;
+  }
+  .footer-row .footer-sep {
+    display: none;
+  }
+  .footer-copyright {
+    font-size: 11.5px;
+    line-height: 1.6;
+    padding: 0 8px;
+  }
 }</style>
 </head>
 <body>
