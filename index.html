@@ -2960,8 +2960,10 @@ html, body { max-width: 100%; overflow-x: hidden; }
   .prizes-grid { grid-template-columns: minmax(0, 1fr); }
   .table-toolbar { flex-direction: column; align-items: stretch; gap: 10px; }
   .table-toolbar .search-box { width: 100%; min-width: 0; max-width: 100%; }
-  .filter-group { overflow-x: auto; flex-wrap: nowrap; -webkit-overflow-scrolling: touch; max-width: 100%; padding-bottom: 4px; }
-  .filter-btn { flex: 0 0 auto; white-space: nowrap; }
+  .table-toolbar .search-box input { min-width: 0; }
+  .event-title-input { margin-left: 0 !important; }
+  .filter-group { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; padding: 6px; border-radius: 20px; overflow-x: visible; max-width: 100%; }
+  .filter-btn { flex: 1 1 auto; padding: 7px 10px; text-align: center; white-space: nowrap; }
   .toolbar-right { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; width: 100%; }
   .toolbar-right .btn { width: 100%; min-width: 0; }
 }
